@@ -1,0 +1,5 @@
+﻿registro_id,subcategoria,indicador,valor,unidade,fonte_id
+R001075,"Fabricação de equipamentos de informática, produtos eletrônicos e ópticos",taxa_inovacao_produto_ou_processo,76.8,%,F026
+R001076,"Fabricação de equipamentos de informática, produtos eletrônicos e ópticos",taxa_inovacao_somente_produto,61.1,%,F026
+R001077,"Fabricação de equipamentos de informática, produtos eletrônicos e ópticos",taxa_inovacao_somente_processo,54.9,%,F026
+R001078,Total da indústria investigada,taxa_inovacao_produto_ou_processo,64.4,%,F026

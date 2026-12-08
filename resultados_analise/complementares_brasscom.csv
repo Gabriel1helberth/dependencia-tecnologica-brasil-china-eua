@@ -1,0 +1,6 @@
+﻿indicador,periodo,valor,unidade,natureza
+empregados_clt_macrossetor,2024,2094273.0,pessoas,observado
+empregados_clt_macrossetor,2025,2125602.0,pessoas,observado
+investimentos_nuvem,2026-2029,765.6,R$ bilhões,projecao_acumulada
+investimentos_inteligencia_artificial,2026-2029,736.6,R$ bilhões,projecao_acumulada
+investimentos_data_centers,2026-2029,252.4,R$ bilhões,projecao_acumulada

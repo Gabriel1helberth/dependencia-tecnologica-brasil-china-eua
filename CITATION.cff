@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Se usar este material, cite-o como abaixo e cite também as fontes originais dos dados."
+title: "Dependência tecnológica brasileira: uma análise das relações comerciais com a China e os Estados Unidos"
+type: report
+authors:
+  - family-names: "Souza"
+    given-names: "Gabriel Helberth de Oliveira Melo"
+date-released: "2026-12-07"
+year: 2026
+institution:
+  name: "Instituto Brasileiro de Ensino, Desenvolvimento e Pesquisa (IDP)"
+  city: "Brasília"
+  country: BR
+license: MIT
+language: por
+keywords:
+  - dependência tecnológica
+  - comércio internacional
+  - indústria eletroeletrônica
+  - Brasil
+  - China
+  - Estados Unidos

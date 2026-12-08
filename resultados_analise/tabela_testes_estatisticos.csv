@@ -1,0 +1,13 @@
+﻿Procedimento,Série (n),Estatística e efeito,Valor-p
+Shapiro–Wilk,"Diferenças anuais importações − exportações, 2018–2025 (8)","W = 0,8545",0.1057
+Teste t pareado,"Importações e exportações anuais, 2018–2025 (8 pares)","t = 15,3207; gl = 7; d_z = 5,42; IC95% de US$ 28,42 a 38,80 bi (R$ 158,7 a 216,7 bi)",1.216e-06
+Wilcoxon pareado,Os mesmos 8 pares anuais,W = 0; rank-biserial = +1,0.007812
+Teste dos sinais,Os mesmos 8 pares anuais,8 anos deficitários em 8,0.007812
+"Spearman, permutação exata","Ano e magnitude do déficit, 2018–2025 (8)","ρ = 0,9762",0.0003968
+Kendall (Mann–Kendall) e Theil–Sen,"Ano e magnitude do déficit, 2018–2025 (8)","τ = 0,929; inclinação de US$ 2,36 bi/ano, ou R$ 13,2 bi/ano (IC95% de US$ 0,71 a 3,89 bi, ou R$ 3,96 a 21,7 bi)",0.0003968
+Kendall e Theil–Sen,"Ano e cobertura, exportações sobre importações, 2018–2025 (8)","τ = -0,07; sem tendência definida",0.9049
+Kendall e Theil–Sen,"Ano e importações totais de bens da China, 2015–2025 (11)","τ = 0,818; inclinação de US$ 4,73 bi/ano, ou R$ 26,4 bi/ano (IC95% de US$ 2,87 a 5,95 bi, ou R$ 16,1 a 33,2 bi)",0.0001323
+Shapiro–Wilk,"Saldo mensal de emprego, maio/2003–ago./2026 (280)","W = 0,9392",2.465e-09
+Friedman e W de Kendall,"Saldo de emprego por mês do ano, 2004–2025 (22 anos × 12 meses)","χ² = 102,23; gl = 11; W = 0,4224",6.451e-17
+Teste dos sinais,Log-razões 2026/2025 de produtos importados da China (11),"8 aumentos em 11; variação mediana de 11,7%",0.2266
+Wilcoxon de postos com sinal,As mesmas 11 log-razões,"Postos com sinal, com a magnitude das variações",0.4131

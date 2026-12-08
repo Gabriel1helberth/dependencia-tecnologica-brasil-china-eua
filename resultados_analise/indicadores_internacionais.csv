@@ -1,0 +1,9 @@
+﻿ano,subcategoria,indicador,valor,unidade,fonte_id
+2010,TiVA,conteudo_de_valor_adicionado_estrangeiro_nas_exportacoes_brutas,9.6,%,F011
+2022,TiVA,conteudo_de_valor_adicionado_estrangeiro_nas_exportacoes_brutas,13.6,%,F011
+2010,TiVA,valor_adicionado_domestico_impulsionado_por_demanda_final_estrangeira,10.5,%,F011
+2022,TiVA,valor_adicionado_domestico_impulsionado_por_demanda_final_estrangeira,18.4,%,F011
+2024,Alta tecnologia,alta_tecnologia,11.0,%,F020
+2024,Comercio de TIC,bens_tic,6.7,%,F021
+2024,Comercio de TIC,bens_tic,0.2,%,F022
+2023,Pesquisa e desenvolvimento,pesquisa_e_desenvolvimento,1.19,%,F023
